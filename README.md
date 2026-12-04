@@ -40,8 +40,7 @@
 ### How I work
 
 I run AI agents like a studio: several Claude Code sessions in parallel, each with its own job, plus my own skills
-for planning, testing and refusing to call anything done before it is proven. In 2026 that came to
-**12 sessions at once** at peak and **4,500+ subagent runs**.
+for planning, testing and refusing to call anything done before it is proven.
 
 ### Also building
 
