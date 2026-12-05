@@ -37,6 +37,12 @@
   </tr>
 </table>
 
+### More projects
+
+- **[Slipkey](https://chromewebstore.google.com/detail/slipkey/pbcchloebhbgjimikdmdognfiglgdmlb)** ·
+  Chrome extension, live on the Web Store. Types your text at a human pace, with realistic typos fixed a moment
+  later. ([source](https://github.com/Ondskabensherre/slipkey))
+
 ### How I work
 
 I run AI agents like a studio: several Claude Code sessions in parallel, each with its own job, plus my own skills
