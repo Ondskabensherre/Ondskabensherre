@@ -42,6 +42,9 @@
 - **[Slipkey](https://chromewebstore.google.com/detail/slipkey/pbcchloebhbgjimikdmdognfiglgdmlb)** ·
   Chrome extension, live on the Web Store. Types your text at a human pace, with realistic typos fixed a moment
   later. ([source](https://github.com/Ondskabensherre/slipkey))
+- **[Infinity Gauntlet](https://steamcommunity.com/sharedfiles/filedetails/?id=3851906941)** ·
+  Terraria mod (tModLoader), on the Steam Workshop. An empty gauntlet you fill with six Infinity Stones by beating
+  the bosses; follows Calamity's progression when Calamity is loaded.
 
 ### How I work
 
